@@ -7,12 +7,16 @@ int main() {
     std::cout << "n (строки), m (столбцы) = ";
     std::cin >> n >> m;
 
-    std::vector<std::vector<int>> matrix(n, std::vector<int>(m, 0));
+    std::vector<std::vector<int>> matrix;
     for (int i = 0; i < n; ++i) {
+        std::vector<int> row; 
         for (int j = 0; j < m; ++j) {
+            int value = 0;
             std::cout << "Элемент (" << i << ", " << j << "): ";
-            std::cin >> matrix[i][j];
+            std::cin >> value;
+            row.push_back(value);
         }
+        matrix.push_back(row);
     }
 
     int minCount = n + 1;

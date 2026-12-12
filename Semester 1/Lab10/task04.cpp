@@ -23,10 +23,12 @@ int main() {
     std::cout << "n = ";
     std::cin >> n;
 
-    std::vector<int> arr(n);
+    std::vector<int> arr;
     for (int i = 0; i < n; ++i) {
+        int value = 0;
         std::cout << "Число №" << i + 1 << ": ";
-        std::cin >> arr[i];
+        std::cin >> value;
+        arr.push_back(value);
     }
     
     int i = 0;

@@ -12,12 +12,16 @@ void Add(Node* head, int value) {
     head->next = p;
 }
 
+void PrintReverse(Node* p) {
+    if (p == nullptr) {
+        return;
+    }
+    PrintReverse(p->next);
+    std::cout << p->value << " ";
+}
+
 void Print(Node* head) {
-   Node* p = head->next;
-    while(p != nullptr) {
-        std::cout << p->value << " ";
-        p = p->next;
-    } 
+    PrintReverse(head->next);
     std::cout << std::endl;
 }
 
@@ -74,12 +78,19 @@ void sortByFirstDigit(Node* head) {
     }
 
     for (int i = 0; i < count - 1; ++i) {
+        bool swapped = false;
         p = head->next;
-        for (int j = i + 1; j < count; ++j) {
-            if (getFirstDigit(p->value) > getFirstDigit(p->next->value)) {
+        
+        for (int j = 0; j < count - 1 - i; ++j) {
+            if (getFirstDigit(p->value) < getFirstDigit(p->next->value)) {
                 std::swap(p->value, p->next->value);
+                swapped = true;
             }
             p = p->next;
+        }
+        
+        if (!swapped) {
+            break;
         }
     }
 }
