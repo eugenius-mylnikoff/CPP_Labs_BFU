@@ -1,0 +1,113 @@
+What Is Python? A Guide to the Fastest-Growing Programming Language
+
+BY WILL HILLIER, UPDATED ON FEBRUARY 23, 2022
+
+
+
+1. What is Python?
+
+Let’s start with the absolute basics.
+
+Like all computer programming languages, Python is used to create algorithms — or sets of instructions — that can be read and implemented by a computer. It is one of countless programming languages used to develop software on the web, and in apps… perhaps including the app you’re using to read this blog right now! Other programming languages you might have heard of include JavaScript, Ruby, C++, and PHP.
+
+Python’s creator, Guido Van Rossum, first released the language in 1991 (fun fact: he named it after Monty Python!) Python is now on its third major release, and has enjoyed a recent surge in popularity. Its syntax (the set of rules that govern its structure) focuses on readability and ease of use, making it a great programming language for beginners. That’s also why it’s perfect for rapid prototyping.
+
+While Python was initially used to produce simple scripts, the simplicity and versatility of its code have found a wide range of applications in the digital age. Its applications have grown to include data analytics, web development, machine learning, and more—but we’ll explore these later on.
+
+
+
+2. What type of language is Python?
+
+ The aim of every computer programming language is to solve computational problems. The ways languages do this can be lumped into different programming styles (known as “paradigms”). It’s important to note here that programming paradigms aren’t mutually exclusive, and that one language can fit into multiple paradigms.
+
+This is exactly the case for Python.
+
+In this section we’ll cover some of Python’s main features, helping you to get a better grasp of how it works. We’ll also familiarize you with some of the terms you might encounter as you learn more about Python, and computer programming in general.
+
+
+
+Python is a general-purpose programming language
+
+Python is what is known as a general-purpose programming language. Simply, this means it has a wide variety of applications. For instance, it is commonly used for web and software development. However, it is also popular for backend (or server-side) programming, data analytics, and for producing system scripts (instructions that tell a computer what to do).
+
+
+
+Python is a high-level programming language
+
+Python is a high-level programming language. This means it comes with many operations built-in behind the source code. Using a process known as ‘abstraction’, programmers can hide the majority of what the computer needs to do, making it easier for coders to focus on achieving their desired goal. In contrast, a low-level language requires much more consideration for how a computer ‘thinks’.
+
+To make this clearer, imagine you have a list of names that you want to sort in alphabetical order. In a high-level language, you’d do this by executing a command such as: ‘sort alphabetically’. In a low-level language, you would have to be far more specific, e.g. ‘A comes before B, B comes before C’, and so on.
+
+While the strengths and limitations of high- and low-level programming are quite nuanced, in general, high-level languages are preferred. They minimize complexity and are more efficient — they’re also easier for beginners to learn.
+
+
+
+Python is an imperative programming language
+
+Two key programming paradigms (or “styles” of programming) are imperative and declarative. Python is an imperative language. This means that it uses a series of statements to tell a computer exactly how to do something. Meanwhile, a declarative language tells the computer what to do, but doesn’t explain how to do it.
+
+For instance, if you wanted a computer to draw a picture of a dog using an imperative language like Python, you would explain each step of the process, i.e. ‘draw a tail, give it a nose, put two eyes above the nose’, and so on. Meanwhile, using a declarative language (like SQL) you would simply instruct the computer to draw a dog, but the computer would decide how to draw it based on pre-existing algorithms.
+
+
+
+Python supports procedural, object-oriented, and functional programming
+
+As a general-purpose language (see above!), Python supports procedural, functional, and object-oriented programming. What does this mean? Without getting into too much detail, the key thing to take away is that each programming paradigm—procedural, object-oriented, and functional—is suited to different kinds of projects. As a multi-paradigm programming language, Python’s strength lies in the fact that it can support all three. This gives Python a wider range of applications, and a broader appeal to different types of programmers. Definitely a strength!
+
+
+
+Python is an interpreted language
+
+Also known as ‘scripting’ languages, interpreted languages like Python take human-readable code, and put it through an interpreter (a program that executes the code, line by line). By contrast, another type of programming language—compiled languages—must be completely translated into computer-readable code before they are executed.
+
+A helpful way to think of this is to imagine an interpreter at an international conference. Their job is to translate each line of a speech as it is being spoken, so that the foreign delegates can understand. In computer programming, the interpreter plays a similar role—it must take each piece of source code and translate it, one line at a time, into a language that the computer can understand. In this analogy, a compiled language would be more like a translated book, i.e. it needs to be converted from beginning to end before it can be read (in this case, by a machine).
+
+Now that we’ve covered some of Python’s key characteristics, let’s explore how it is used.
+
+
+
+3. What is Python used for?
+
+In this section, we’ll briefly cover why Python is so popular, before looking at some real-life applications.
+
+
+
+Reasons data analysts and developers love Python
+
+We’ve touched on some of Python’s benefits and features, but here’s a quick reminder of why developers, data analysts and data scientists love using it:
+
+		Python is general purpose: It supports a number of programming paradigms, meaning it can be used for many different types of project.
+
+		The code is easy to learn: Python’s syntax is intuitive and easy to grasp, making it a great language for beginners and experienced programmers alike.
+
+		It is platform-independent: Python’s code can be run on any computer operating system, with only minor tweaks required.
+
+		It is suitable for fast coding: Python allows for quick coding and easy debugging (fixing errors) making it perfect for rapid application development.
+
+		Strong standard library: Python’s standard library is well-stocked. It has a wide range of modules, syntax guides, and other supporting documentation.
+
+		Massive range of third-party libraries: Python has a huge selection of tools, reusable code, and third-party libraries that cover a wide range of applications.
+
+		It has a big online community: Python’s active community is constantly evolving, problem-solving, and sharing its open-source code.
+
+
+
+4. Is Python a good language to learn?
+
+Python is an excellent language for beginners. Its straightforward syntax is relatively intuitive, making it far less complex to learn than some computer programming languages. What’s more, its range of third-party libraries is easily accessible through the Python Package Index (PyPI). PyPI contains over 70,000 libraries of reusable, open-source code, which can be adapted for any number of purposes.
+
+For those dipping a toe into computer programming, Python’s level of abstraction (keeping only the most important information, in order to make it easier to reuse) is highly beneficial.
+
+More experienced coders will find much to like about Python, too. While some argue that it is a little slow during execution, this is more than made up for in productivity time. A highly succinct and expressive coding language, Python requires much less time, effort and lines of code to perform operations, than more complex, or lower-level languages (such as C).
+
+Finally, Python’s burgeoning community makes it easy to problem solve — and quickly! Now on its third release, and regularly updated, Python is constantly improving with a community that is there to help each other when it’s needed. There is certainly no need to worry about support disappearing any time soon.
+
+
+
+5. How can I learn Python?
+
+As a beginner, the best way to start learning Python is to download the code and to start playing around with it. This will help bring to life the more complex concepts we have touched (such as the different programming styles, or ‘paradigms’).
+
+Before installing, you’ll need to choose a text editor or integrated development environment (IDE) for coding in Python. Many modern computers have Python pre-installed, but if not, the Python Wiki provides clear instructions on how to download and install Python for Windows, Mac, and Linux systems. And it is completely free!
+
+Once you’ve picked a text editor and downloaded the language, a sensible starting point is to check out the Python Standard Library, or to play with some sample code.
