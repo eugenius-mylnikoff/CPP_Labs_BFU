@@ -1,4 +1,5 @@
 #include <iostream>
+#include <fstream>
 #include <string>
 #include <vector>
 #include <algorithm>
@@ -52,45 +53,31 @@ std::string toLowerCase(const std::string& word) {
     return result;
 }
 
-void trimEnd(std::string& word) {
-    while (word.size() > 0 && !std::isalpha((unsigned char)word.back())) {
-        word.pop_back();
-    }
-}
 
 int main() {
-    std::string text;
-    std::cout << "Текст: ";
-    std::getline(std::cin, text);
+    std::ifstream fin("tests/test_line01.txt");
+    if (!fin.is_open()) {
+        std::cerr << "Ошибка: не удалось открыть файл" << std::endl;
+        return 1;
+    }
 
     std::vector<std::string> words;
     std::string word;
 
-    for (size_t i = 0; i < text.size(); ++i) {
-        char ch = text[i];
-        if (std::isalpha((unsigned char)ch)) {
-            word += ch;
+    while (fin >> word) {
+        while (word.size() > 0 && !std::isalpha((unsigned char)word.back())) {
+            word.pop_back();
         }
-        else if ((ch == '\'' || ch == '-') && !word.empty()) {
-            word += ch;
-        }
-        else {
-            if (!word.empty()) {
-                trimEnd(word);
-                if (!word.empty()) {
-                    words.push_back(word);
-                }
-                word.clear();
-            }
-        }
-    }
 
-    if (!word.empty()) {
-        trimEnd(word);
+        while (word.size() > 0 && !std::isalpha((unsigned char)word.front())) {
+            word.erase(word.begin());
+        }
+        
         if (!word.empty()) {
             words.push_back(word);
         }
     }
+    fin.close();
 
     std::vector<std::string> noRepeat;
     std::vector<std::string> withRepeat;
@@ -104,9 +91,9 @@ int main() {
     }
 
     if (noRepeat.size() > 1) {
-        for (int i = 0; i < (int)noRepeat.size() - 1; ++i) {
+        for (size_t i = 0; i < noRepeat.size() - 1; ++i) {
             bool swapped = false;
-            for (int j = 0; j < (int)noRepeat.size() - 1 - i; ++j) {
+            for (size_t j = 0; j < noRepeat.size() - 1 - i; ++j) {
                 std::string wordA = toLowerCase(noRepeat[j]);
                 std::string wordB = toLowerCase(noRepeat[j + 1]);
 
@@ -122,17 +109,24 @@ int main() {
         }
     }
 
-    std::cout << "\nСлова без повторяющихся букв:" << std::endl;
+    std::ofstream fout("output02.txt");
+    if (!fout.is_open()) {
+        std::cerr << "Ошибка: не удалось создать файл" << std::endl;
+        return 1;
+    }
+
+    fout << "Слова без повторяющихся букв:" << std::endl;
     for (size_t i = 0; i < noRepeat.size(); ++i) {
-        std::cout << noRepeat[i] << " ";
+        fout << noRepeat[i] << "\n";
     }
-    std::cout << std::endl;
+    fout << "\n" << std::endl;
 
-    std::cout << "\nОстальные слова:" << std::endl;
+    fout << "Остальные слова:" << std::endl;
     for (size_t i = 0; i < withRepeat.size(); ++i) {
-        std::cout << removeVowels(withRepeat[i]) << " ";
+        fout << removeVowels(withRepeat[i]) << "\n";
     }
-    std::cout << std::endl;
+    fout << std::endl;
 
+    fout.close();
     return 0;
 }

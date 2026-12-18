@@ -15,7 +15,6 @@ bool isVowel(char ch) {
     return false;
 }
 
-
 std::string findDoubleVowel(const std::string& word) {
     std::string result = "";
 
@@ -31,12 +30,11 @@ std::string findDoubleVowel(const std::string& word) {
             result += currentChar;
             result += nextChar;
 
-            i++;
+            ++i;
         }
     }
     return result;
 }
-
 
 std::string toUpperCase(const std::string& word) {
     std::string result = word;
@@ -59,6 +57,7 @@ bool canAddToWord(const std::string& text, int i, const std::string& word) {
     
     return false;
 }
+
 
 int main() {
     std::ifstream fin("tests/test01.txt");
