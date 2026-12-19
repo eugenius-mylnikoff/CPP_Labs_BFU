@@ -6,19 +6,18 @@
 #include <cctype>
 
 bool hasRepeatingLetters(const std::string& word) {
+    bool letters[26] = {false};
+
     for (size_t i = 0; i < word.size(); ++i) {
-        if (!std::isalpha((unsigned char)word[i])) continue; 
-
-        for (size_t j = i + 1; j < word.size(); ++j) {
-            if (!std::isalpha((unsigned char)word[j])) continue;
-            
-            char charI = std::tolower((unsigned char)word[i]);
-            char charJ = std::tolower((unsigned char)word[j]);
-
-            if (charI == charJ) {
-                return true;
-            }
+        if (!std::isalpha((unsigned char)word[i])) {
+            continue;
         }
+
+        unsigned char lowerChar = std::tolower((unsigned char)word[i]) - 'a';
+        if (letters[lowerChar]) {
+            return true;
+        }
+        letters[lowerChar] = true;
     }
     return false;
 }
@@ -109,6 +108,10 @@ int main() {
         }
     }
 
+    for (size_t i = 0; i < withRepeat.size(); ++i) {
+        withRepeat[i] = removeVowels(withRepeat[i]);
+    }
+
     std::ofstream fout("output02.txt");
     if (!fout.is_open()) {
         std::cerr << "Ошибка: не удалось создать файл" << std::endl;
@@ -123,7 +126,7 @@ int main() {
 
     fout << "Остальные слова:" << std::endl;
     for (size_t i = 0; i < withRepeat.size(); ++i) {
-        fout << removeVowels(withRepeat[i]) << "\n";
+        fout << withRepeat[i] << "\n";
     }
     fout << std::endl;
 

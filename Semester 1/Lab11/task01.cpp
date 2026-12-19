@@ -10,7 +10,7 @@ bool containsForbidden(const std::string& word, const char forbidden[], int coun
          char currentChar = std::tolower((unsigned char)word[i]);
 
         for (int j = 0; j < count; ++j) {
-            if (currentChar == std::tolower((unsigned char)forbidden[j])) {
+            if (currentChar == forbidden[j]) {
                 return true;
             }
         }
@@ -44,9 +44,15 @@ int main() {
         return 1;
     }
 
-    char forbidden[3];
+    int x = 3;
+    char forbidden[x];
     std::cout << "Запрещённые буквы: ";
     std::cin >> forbidden[0] >> forbidden[1] >> forbidden[2];
+
+    for (int i = 0; i < x; ++i) {
+        forbidden[i] = std::tolower(forbidden[i]);
+    }
+
 
     int N;
     std::cout << "N = ";
@@ -68,7 +74,7 @@ int main() {
             continue;
         }
 
-        if (!containsForbidden(word, forbidden, 3)) {
+        if (!containsForbidden(word, forbidden, x)) {
             if (!alreadyExists(goodWords, word)) {
                 goodWords.push_back(word);
             }

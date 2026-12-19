@@ -60,7 +60,7 @@ bool canAddToWord(const std::string& text, int i, const std::string& word) {
 
 
 int main() {
-    std::ifstream fin("tests/test01.txt");
+    std::ifstream fin("tests/test03.txt");
     if (!fin.is_open()) {
         std::cerr << "Ошибка: не удалось открыть файл" << std::endl;
         return 1;
